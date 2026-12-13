@@ -1,0 +1,6 @@
+      Student        Test1  Test2  Test3  Test4  Test5  Average 
+Michael Johnson       85     92     78     88     95     87.60  
+Sarah Williams        90     84     91     87     93     89.00  
+Kalab Habtamu         92     88     95     90     87     90.40  
+Amara Okafor          79     85     88     91     84     85.40  
+Daniel Reyes          94     89     76     82     90     86.20  

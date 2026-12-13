@@ -1,0 +1,59 @@
+Lab 3b - Introduction to Objects: Input and Output
+Kalab Habtamu - COSC112
+
+==================================================
+Question 1: Employee Payroll - Algorithm
+==================================================
+
+Input:
+  - employees.txt: each line has first name, last name, hourly rate, hours worked
+
+Output:
+  - payroll.txt: each employee's name, hourly rate, hours worked, and gross pay
+
+Steps:
+  1. Start
+  2. Open employees.txt for reading using FileReader and Scanner
+  3. Open payroll.txt for writing using PrintWriter
+  4. Write the column headers (Employee, Rate, Hours, Gross Pay) to payroll.txt
+  5. While employees.txt has more data:
+       5.1 Read firstName and lastName
+       5.2 Read hourlyRate
+       5.3 Read hoursWorked
+       5.4 grossPay = hourlyRate x hoursWorked
+       5.5 Write the employee's full name in a fixed-width field,
+           hourlyRate to 2 decimal places, hoursWorked to 1 decimal place,
+           and grossPay to 2 decimal places to payroll.txt
+  6. Close employees.txt
+  7. Close payroll.txt
+  8. Display a message that the payroll report was written
+  9. Stop
+
+
+==================================================
+Question 2: Student Grade Report - Algorithm
+==================================================
+
+Input:
+  - grades.txt: each line has first name, last name, and five test scores
+
+Output:
+  - gradeReport.txt: each student's name, five test scores, and average
+
+Steps:
+  1. Start
+  2. Open grades.txt for reading using Scanner
+  3. Open gradeReport.txt for writing using PrintWriter
+  4. Write the column headers (Student, Test1, Test2, Test3, Test4, Test5,
+     Average), each centered above its column, to gradeReport.txt
+  5. While grades.txt has more data:
+       5.1 Read firstName and lastName
+       5.2 Read test1, test2, test3, test4, test5
+       5.3 average = (test1 + test2 + test3 + test4 + test5) / 5.0
+       5.4 Write the student's full name, the five test scores, and the
+           average to 2 decimal places, aligned under the headers,
+           to gradeReport.txt
+  6. Close grades.txt
+  7. Close gradeReport.txt
+  8. Display a message that the grade report was written
+  9. Stop
